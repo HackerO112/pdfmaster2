@@ -68,3 +68,18 @@ PDF Master 2 features a comprehensive UI/UX overhaul:
 ```bash
 adb install -r release/PDF-Master-2-v2.0.0.apk
 ```
+
+---
+
+## 🆓 Free alternative to paid tools
+
+PDF Master 2 is free and fully offline. It replaces paid PDF, scanning and presentation-remote subscriptions:
+
+| Paid tool | What people pay for | Free alternative in PDF Master 2 |
+| :--- | :--- | :--- |
+| **Adobe Acrobat Pro** | Subscription for PDF editing, merging, splitting and compression | Free reader, annotation editor, merge, split, page manager and compress tools |
+| **PDFelement Pro** | Paid PDF editing and conversion | Free PDF to images, annotations, bookmarks and non-destructive save copy |
+| **Smallpdf Pro** | Paid online PDF tools and file limits | Free offline PDF toolkit with no uploads and no file limits |
+| **CamScanner Premium** | Subscription for scan-to-PDF and image export | Free Photos to PDF and PDF to images with local processing |
+| **WPS Office Premium** | Subscription for PDF and office features | Free Android PDF studio with no account and no network permission |
+| **Presentation clickers / remote apps** | Paid hardware or apps for slide control | Free SlideView mode with volume keys, keyboard keys, laser pointer, blackout and timer |
