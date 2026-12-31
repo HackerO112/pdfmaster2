@@ -1,11 +1,15 @@
-# PDF Master 2 — Offline Presentation Player & Document Studio
+<img src=".github/readme-cover.svg" width="100%" alt="PDF Master 2 — From PDF to presentation." />
 
-A complete, free, and open-source native Android application uniting the **SlideView** presentation engine and the full **PDF Master** document toolkit into an ultra-premium, privacy-first offline suite.
+[SlideView](#guide-1)　·　[Document Toolkit](#guide-2)　·　[Release](#guide-3)
 
-![FreeDroid Studio Identity](https://img.shields.io/badge/Identity-FreeDroid_Studio_2.0-00E676?style=for-the-badge)
-![License](https://img.shields.io/badge/License-GPL_v3-10B981?style=for-the-badge)
-![Target Android](https://img.shields.io/badge/Android-API_26_to_36-059669?style=for-the-badge)
-![Privacy](https://img.shields.io/badge/Privacy-100%25_Offline_Zero_Tracking-000000?style=for-the-badge)
+# PDF Master 2
+
+Use the document toolkit to prepare your file, then open it in SlideView to present it. The release section includes the APK path and installation instructions.
+
+> **During a presentation**  
+> Use the volume keys for slide changes and the blackout control when you want the audience to focus on the speaker.
+
+<sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
 
@@ -21,6 +25,8 @@ PDF Master 2 features a comprehensive UI/UX overhaul:
 
 ---
 
+<a name="guide-1"></a>
+
 ## 📽️ Core Features: SlideView Presentation Engine
 
 1. **True Sticky Fullscreen Immersion**: Status and navigation bars completely hidden with transient swipe reveals; notch/display cutouts handled via `shortEdges`.
@@ -35,6 +41,8 @@ PDF Master 2 features a comprehensive UI/UX overhaul:
 8. **Auto-Advance Slideshow**: Automated slide progression (Off, 5s, 10s, 15s, 30s, 60s).
 
 ---
+
+<a name="guide-2"></a>
 
 ## 🛠️ Complete PDF Document Toolkit
 
@@ -57,6 +65,8 @@ PDF Master 2 features a comprehensive UI/UX overhaul:
 10. **100% Offline Privacy**: Zero internet permissions (`android.permission.INTERNET` omitted).
 
 ---
+
+<a name="guide-3"></a>
 
 ## 📦 Deliverables & Verification
 
