@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="PDF Master 2 — From PDF to presentation." />
 
-[SlideView](#guide-1)　·　[Document Toolkit](#guide-2)　·　[Release](#guide-3)
+[Visual tour](#tour)　·　[SlideView](#guide-1)　·　[Document Toolkit](#guide-2)　·　[Release](#guide-3)
 
 # PDF Master 2
 
@@ -12,6 +12,18 @@ Use the document toolkit to prepare your file, then open it in SlideView to pres
 <sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## Prepare and present
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="Document toolkit alongside SlideView Hub with hardware controls and laser colour." /></a>
+
+<sub>UI illustrations based on the Android screens. The sample PDF is fictional.</sub>
+
+1. Choose **Open PDF** or create a document from photos.
+2. Use the toolkit to arrange the pages and save a copy.
+3. Choose the deck in **SlideView Hub** and configure hardware navigation before presenting.
 
 ## 💎 FreeDroid 2.0 Design & UI/UX Enhancements
 
